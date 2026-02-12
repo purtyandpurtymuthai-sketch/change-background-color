@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 2</title>
+</head>
+<body>
+    <p>✅ Assignment 2 – Change Background Color
+
+Task:
+
+Create a button “Change Color”
+
+When clicked, change the background color of the page randomly.
+
+Hint: Use an array of colors or generate a random color.</p>
+
+<div>
+    <button>Change Color</button>
+</div>
+    <script>
+        var arr1=["blue","red","green","lightblue","yellow"];
+        var i=0;
+        document.getElementsByTagName("button")[0].addEventListener("click",function(){
+            if(i==5)
+            {
+                i=0;
+                document.body.style.backgroundColor=arr1[i];
+            }
+            else
+                document.body.style.backgroundColor=arr1[i];
+            i++;
+        })
+    </script>
+</body>
+</html>
